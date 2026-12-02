@@ -10,7 +10,7 @@ class Solution:
 
             if total == target:
                 return [left + 1, right + 1]
-
+# We need a bigger sum. Because the array is sorted, move left forward to the next bigger number:
             elif total < target:
                 left += 1
 
